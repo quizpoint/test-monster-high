@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Monster High</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="container">
+
+    <!-- Página de inicio -->
+    <section id="inicio" class="page active">
+        <h1>Descubre tu personaje de Monster High</h1>
+        <img src="images/images_inicio.jpg" alt="Monster High">
+        <button class="btn" onclick="goTo('p1')">Start</button>
+    </section>
+
+    <!-- Plantilla de preguntas -->
+    <section id="p1" class="page">
+        <h1>¿Dónde te gustaría estar ahora?</h1>
+        <div class="options">
+            <button class="option-btn" onclick="selectOption('p1','a', this)">Estudio de moda</button>
+            <button class="option-btn" onclick="selectOption('p1','b', this)">Laboratorio</button>
+            <button class="option-btn" onclick="selectOption('p1','c', this)">Transilvania</button>
+            <button class="option-btn" onclick="selectOption('p1','d', this)">Océano</button>
+            <button class="option-btn" onclick="selectOption('p1','e', this)">Egipto</button>
+            <button class="option-btn" onclick="selectOption('p1','f', this)">Central de noticias</button>
+        </div>
+
+        <div class="nav-buttons">
+            <span></span>
+            <button class="btn" onclick="next('p1','p2')">Siguiente</button>
+        </div>
+    </section>
+
+    <section id="p2" class="page">
+        <h1>¿Qué mascota te gustaría tener?</h1>
+
+        <div class="options">
+            <button class="option-btn" onclick="selectOption('p2','a', this)">Gato</button>
+            <button class="option-btn" onclick="selectOption('p2','b', this)">Perro</button>
+            <button class="option-btn" onclick="selectOption('p2','c', this)">Murciélago</button>
+            <button class="option-btn" onclick="selectOption('p2','d', this)">Piraña</button>
+            <button class="option-btn" onclick="selectOption('p2','e', this)">Serpiente</button>
+            <button class="option-btn" onclick="selectOption('p2','f', this)">Hurón</button>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="btn" onclick="goTo('p1')">Volver</button>
+            <button class="btn" onclick="next('p2','p3')">Siguiente</button>
+        </div>
+    </section>
+
+    <section id="p3" class="page">
+        <h1>¿Cuál personaje te gusta más?</h1>
+
+        <div class="options">
+            <button class="option-btn" onclick="selectOption('p3','a', this)">Draculaura</button>
+            <button class="option-btn" onclick="selectOption('p3','b', this)">Jackson Jekyll</button>
+            <button class="option-btn" onclick="selectOption('p3','c', this)">Clawd Wolf</button>
+            <button class="option-btn" onclick="selectOption('p3','d', this)">Gil Webber</button>
+            <button class="option-btn" onclick="selectOption('p3','e', this)">Deuce Gorgon</button>
+            <button class="option-btn" onclick="selectOption('p3','f', this)">Porter Geiss</button>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="btn" onclick="goTo('p2')">Volver</button>
+            <button class="btn" onclick="next('p3','p4')">Siguiente</button>
+        </div>
+    </section>
+
+    <section id="p4" class="page">
+        <h1>¿Qué te gusta vestir?</h1>
+
+        <div class="options">
+            <button class="option-btn" onclick="selectOption('p4','a', this)">Chaqueta de cuero</button>
+            <button class="option-btn" onclick="selectOption('p4','b', this)">Cuadriculado</button>
+            <button class="option-btn" onclick="selectOption('p4','c', this)">Pink</button>
+            <button class="option-btn" onclick="selectOption('p4','d', this)">Ropa tropical</button>
+            <button class="option-btn" onclick="selectOption('p4','e', this)">Algo brillante</button>
+            <button class="option-btn" onclick="selectOption('p4','f', this)">Elegante</button>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="btn" onclick="goTo('p3')">Volver</button>
+            <button class="btn" onclick="next('p4','p5')">Siguiente</button>
+        </div>
+    </section>
+
+    <section id="p5" class="page">
+        <h1>¿Qué accesorio te gusta usar?</h1>
+
+        <div class="options">
+            <button class="option-btn" onclick="selectOption('p5','a', this)">Collar</button>
+            <button class="option-btn" onclick="selectOption('p5','b', this)">Corbata</button>
+            <button class="option-btn" onclick="selectOption('p5','c', this)">Sombrilla</button>
+            <button class="option-btn" onclick="selectOption('p5','d', this)">Lentes de sol</button>
+            <button class="option-btn" onclick="selectOption('p5','e', this)">Aros</button>
+            <button class="option-btn" onclick="selectOption('p5','f', this)">Plateado</button>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="btn" onclick="goTo('p4')">Volver</button>
+            <button class="btn" onclick="showResult()">Resultado</button>
+        </div>
+    </section>
+
+    <!-- Resultado -->
+    <section id="resultado" class="page">
+        <h1>Tu personaje es:</h1>
+        <h2 id="resultado-nombre"></h2>
+        <img id="resultado-img" src="" alt="Tu personaje">
+        <button class="btn" onclick="restart()">Start Again</button>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
